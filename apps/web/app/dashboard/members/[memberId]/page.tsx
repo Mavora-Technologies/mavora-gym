@@ -16,6 +16,10 @@ import {
 import { apiRequest, ApiClientError } from "@/lib/api";
 import { useAuth } from "@/context/AuthContext";
 
+export function generateStaticParams() {
+  return [{ memberId: "sample" }];
+}
+
 const PROFILE_TABS = [
   { id: "overview", label: "Overview" },
   { id: "personal", label: "Personal Info" },
