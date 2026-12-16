@@ -1,0 +1,12 @@
+
+node_modules/
+apps/*/node_modules/
+web/node_modules/
+.next/
+apps/*/.next/
+web/.next/
+
+node_modules/
+**/node_modules/
+.next/
+**/.next/
