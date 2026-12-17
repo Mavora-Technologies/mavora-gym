@@ -20,13 +20,7 @@ import {
 import { apiRequest, ApiClientError } from "@/lib/api";
 import { useAuth } from "@/context/AuthContext";
 
-const LOGO_CANDIDATES = [
-  "/fitness-logo.png",
-  "/fitness-logo.svg",
-  "/fitness-logo.webp",
-  "/fitness-logo.jpg",
-  "/app/public/fitness-logo",
-];
+const LOGO_CANDIDATES = ["/fitness-logo.jpg", "/fitness-logo.png"];
 
 const GYM_LOGIN_PHOTO =
   "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1600&q=80";

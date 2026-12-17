@@ -12,4 +12,5 @@ router.post("/refresh", (req, res, next) => authController.refresh(req, res, nex
 router.post("/logout", authenticate, (req, res, next) => authController.logout(req, res, next));
 router.get("/me", authenticate, (req, res, next) => authController.me(req, res, next));
 
+export { router };
 export default router;
